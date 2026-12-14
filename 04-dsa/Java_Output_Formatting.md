@@ -213,17 +213,50 @@ System.out.printf("Score: 90%%");    // Prints: Score: 90%
 
 ---
 
-## 10. Practice Problems
+**Printing Double Quotes and Escape Sequences**
 
-Practise these HackerRank Java problems:
+To print double quotes (`"`) in the output, use the escape character `\`.
 
-1. Java Stdin and Stdout I
-2. Java Output Formatting
-3. Java Datatypes
-4. Java Loops I
+## Syntax
 
----
+```java
+System.out.println("\"Hello Java\"");
+```
 
+**Output:**
+
+```
+"Hello Java"
+```
+
+## Examples
+
+```java
+System.out.println("\"Java\"");
+System.out.println("She said, \"Hello\"");
+System.out.println("\"Welcome to Java Programming\"");
+```
+
+**Output:**
+
+```
+"Java"
+She said, "Hello"
+"Welcome to Java Programming"
+```
+
+## Important Escape Sequences
+
+| Escape sequence | Meaning       |
+|-----------------|---------------|
+| `\"`            | Double quote  |
+| `\'`            | Single quote  |
+| `\\`            | Backslash     |
+| `\n`            | New line      |
+| `\t`            | Tab           |
+| `\b`            | Backspace     |
+
+> **Remember:** `\"` is used to print double quotes inside a Java String.
 ## Key Takeaway
 
 Use `print()` for same-line output, `println()` for output followed by a new line, and `printf()` when you need formatted output.
