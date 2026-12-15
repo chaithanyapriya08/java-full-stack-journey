@@ -1,0 +1,19 @@
+# DSA Practice Log
+
+One `.md` file per day, holding every problem I solved that day with the approach, code, mistakes and key learnings. Copy `DAY_TEMPLATE.md` at the start of each day.
+
+## Daily Log
+
+| Day | Date | Topics | Problems | File |
+|-----|------|--------|----------|------|
+| 01 | (add date) | If-else, Ternary, Even/Odd, Vowel | 4 | [Day_01.md](logic_building/Day_01/Day_01.md) |
+| 02 | 14-12-2026 | Loops, Math, Digits, Fibonacci, Primes | 11 | [Day_02.md](logic_building/Day_02/Day_02.md) |
+| 03 | 16-12-2026 | Divisors, GCD, LCM, Arrays | 11 | [Day_03.md](logic_building/Day_03/Day_03.md) |
+
+## Revision List
+
+Problems to redo after a week:
+
+- [ ] Day 01: Largest of three (equal values), Leap year, Even or odd (bitwise), Vowel or consonant
+- [ ] Day 02: Factorial, Count digits, Palindrome (edge cases), Fibonacci, Prime check (perfect squares)
+- [ ] Day 03: Armstrong, Perfect Number, GCD, LCM, Largest in Array, Second Largest, Check Sorted Array
