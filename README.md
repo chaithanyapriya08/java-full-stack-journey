@@ -1,6 +1,6 @@
 # 🚀 Java Full Stack Journey — Job-Ready
 
-Documenting my 6-month journey from ECE graduate to Java Full Stack Developer, one milestone at a time. This repo is my public build-log: notes, projects, and code from the FullStackExperts Academy (FSE 61) program.
+Documenting my  journey from ECE graduate to Java Full Stack Developer, one milestone at a time. This repo is my public build-log: notes, projects, and code from the FullStackExperts Academy (FSE 61) program.
 
 
 
