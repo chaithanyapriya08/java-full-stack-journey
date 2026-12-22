@@ -1,6 +1,6 @@
 # Day 07: Strings (Longest Common Prefix)
 
-**Date:** 22-12-2026
+**Date:** 21-12-2026
 **Topics covered:** strings, prefix, nested loops
 **Problems solved:** 1
 **Platform:** LeetCode
