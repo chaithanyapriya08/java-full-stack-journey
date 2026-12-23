@@ -13,6 +13,7 @@ One `.md` file per day, holding every problem I solved that day with the approac
 | 05 | 18-12-2026 | Strings, Palindromes, Subarrays | 5 | [Day_05.md](https://github.com/chaithanyapriya08/java-full-stack-journey/blob/main/04-dsa/logic_building/Day_05.md) |
 | 06 | 19-12-2026 | Strings: Anagram, Unique Character | 2 | [Day_06.md](https://github.com/chaithanyapriya08/java-full-stack-journey/blob/main/04-dsa/logic_building/Day_06.md) |
 | 07 | 21-12-2026 | Strings: Longest Common Prefix | 1 | [Day_07.md](https://github.com/chaithanyapriya08/java-full-stack-journey/blob/main/04-dsa/logic_building/Day_07.md) |
+| 08 | 22-12-2026 | Arrays and Math Logic | 5 | [Day_08.md](https://github.com/chaithanyapriya08/java-full-stack-journey/blob/main/04-dsa/logic_building/Day_08.md) |
 
 ## Revision List
 
@@ -25,3 +26,4 @@ Problems to redo after a week:
 - [ ] Day 05: Palindrome Number, Reverse String, Maximum Subarray, Valid Palindrome
 - [ ] Day 06: Valid Anagram, First Unique Character
 - [ ] Day 07: Longest Common Prefix
+- [ ] Day 08: Sign of Product, Fizz Buzz, Average Salary, Largest Perimeter Triangle, Rectangle Overlap
